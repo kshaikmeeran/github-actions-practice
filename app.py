@@ -1,4 +1,4 @@
-#This code will be used for pipeline testing .
+#This code will be used for pipeline testing and verifying
 from flask import Flask, render_template
 app = Flask(__name__)
 
